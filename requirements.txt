@@ -1,0 +1,5 @@
+azure-storage-blob
+azure-ai-documentintelligence
+python-dotenv
+pandas
+pytest
