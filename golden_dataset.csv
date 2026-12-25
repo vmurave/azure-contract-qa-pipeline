@@ -1,0 +1,2 @@
+file,contract_id,effective_date,end_date,net_amount,vat_amount,gross_amount,notice_period_months
+contract_001_test.json,CTR-2026-001,01.01.2026,31.12.2026,"48.000,00","9.120,00","57.120,00",3

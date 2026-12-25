@@ -1,0 +1,8 @@
+file,field,expected,actual,match
+contract_001_test.json,contract_id,CTR-2026-001,CTR-2026-001,True
+contract_001_test.json,effective_date,01.01.2026,01.01.2026,True
+contract_001_test.json,end_date,31.12.2026,31.12.2026,True
+contract_001_test.json,net_amount,"48.000,00","48.000,00",True
+contract_001_test.json,vat_amount,"9.120,00","9.120,00",True
+contract_001_test.json,gross_amount,"57.120,00","57.120,00",True
+contract_001_test.json,notice_period_months,3,3,True
